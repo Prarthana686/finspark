@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "customer": "Hari",
+        "amount": 480000,
+        "merchant": "Amazon",
+        "status": "Blocked",
+        "risk": "Critical",
+        "location": "Russia",
+        "device": "Windows Laptop",
+        "time": "10:05 AM"
+    },
+    {
+        "id": 2,
+        "customer": "Rahul",
+        "amount": 1200,
+        "merchant": "Swiggy",
+        "status": "Success",
+        "risk": "Low",
+        "location": "Coimbatore",
+        "device": "Android",
+        "time": "11:20 AM"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "severity": "Critical",
+        "title": "Possible Account Takeover",
+        "description": "Foreign login followed by high-value transaction.",
+        "time": "10:05 AM"
+    },
+    {
+        "id": 2,
+        "severity": "Medium",
+        "title": "Multiple Failed Logins",
+        "description": "Five failed login attempts detected.",
+        "time": "09:30 AM"
+    }
+]

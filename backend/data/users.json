@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Hari",
+    "risk_score": 96
+  },
+  {
+    "id": 2,
+    "name": "Rahul",
+    "risk_score": 15
+  }
+]

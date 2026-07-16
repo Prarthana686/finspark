@@ -1,0 +1,24 @@
+[
+    {
+        "user_id": 1,
+        "username": "Hari",
+        "login_time": "10:00 AM",
+        "device": "Windows Laptop",
+        "location": "Russia",
+        "ip": "185.45.23.11",
+        "vpn": true,
+        "password_changed": true,
+        "failed_logins": 3
+    },
+    {
+        "user_id": 2,
+        "username": "Rahul",
+        "login_time": "09:20 AM",
+        "device": "Samsung S24",
+        "location": "Coimbatore",
+        "ip": "192.168.1.25",
+        "vpn": false,
+        "password_changed": false,
+        "failed_logins": 0
+    }
+]
